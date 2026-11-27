@@ -1,0 +1,14 @@
+# When an account joins from a new IP, the old IP is freed for other accounts.
+# Keeps people with changing (dynamic) IPs from getting locked out.
+follow-account: true
+
+# IPs that haven't been used for this many days are freed. 0 turns it off.
+expire-days: 30
+
+# IPs where several accounts may play, such as a shared house or a CGNAT provider.
+shared-ips: []
+
+# Accounts (UUIDs) that are never blocked.
+exempt: []
+
+kick-message: "<red>This connection is already linked to another account.</red><newline><gray>Only one account per IP can play here. Talk to an admin if this is a mistake.</gray>"

@@ -1,0 +1,11 @@
+name: IPGuard
+version: '${version}'
+main: ipguard.px.IPGuardPlugin
+api-version: '26.3'
+author: pxotitas
+description: One account per IP address.
+libraries:
+  - org.jetbrains.kotlin:kotlin-stdlib:2.4.20
+permissions:
+  ipguard.admin:
+    default: op
